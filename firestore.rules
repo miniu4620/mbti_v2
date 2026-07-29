@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /guestbookEntries/{document} {
+      allow read, write: if true;
+    }
+    match /chemistryCandidates/{document} {
+      allow read, write: if true;
+    }
+    match /savedRecipes/{document} {
+      allow read, write: if true;
+    }
+  }
+}

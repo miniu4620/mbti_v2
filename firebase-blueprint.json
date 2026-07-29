@@ -1,0 +1,50 @@
+{
+  "entities": {
+    "guestbookEntries": {
+      "title": "Digital Guestbook Entry",
+      "description": "Guestbook entries created by workshop participants.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "mbti": { "type": "string" },
+        "message": { "type": "string" },
+        "perfumeTitle": { "type": "string" },
+        "teamId": { "type": "number" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["name", "mbti", "message"]
+    },
+    "chemistryCandidates": {
+      "title": "Team Chemistry Copywriting Candidate",
+      "description": "Copywriting contest ideas created by teams during the workshop.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "teamId": { "type": "number" },
+        "name": { "type": "string" },
+        "story": { "type": "string" },
+        "votes": { "type": "number" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["teamId", "name", "story", "votes"]
+    },
+    "savedRecipes": {
+      "title": "Saved Perfume Recipe Card",
+      "description": "Perfume recipe cards created by workshop participants.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "creatorName": { "type": "string" },
+        "userMBTI": { "type": "string" },
+        "teamId": { "type": "number" },
+        "chosenType": { "type": "string" },
+        "perfumeTitle": { "type": "string" },
+        "threeLineStory": { "type": "array", "items": { "type": "string" } },
+        "keywords": { "type": "array", "items": { "type": "string" } },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["creatorName", "perfumeTitle"]
+    }
+  }
+}
